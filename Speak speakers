@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Sticker | Custom Stickers All Types</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary: #FF4500; /* Orange-Red */
+            --secondary: #FFD700; /* Gold */
+            --dark: #121212;
+            --light: #F4F4F4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        /* Navbar */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--dark);
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .logo span { color: var(--primary); }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+        
+        .btn-cta {
+            background: var(--primary);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 50px;
+        }
+
+        /* Hero Section */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+
+        p.subtitle {
+            font-size: 1.5rem;
+            color: #555;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn-large {
+            background: var(--dark);
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .btn-large:hover { transform: scale(1.05); }
+
+        /* Products Grid */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin: 60px 0 10px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px 10%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card-img {
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #aaa;
+        }
+
+        /* Visual placeholders for types */
+        .img-vinyl { background: #333; color: white; }
+        .img-holo { background: linear-gradient(45deg, silver, white, silver); }
+        .img-clear { background: rgba(0,0,0,0.1); }
+
+        .card-info { padding: 20px; }
+        .card-info h3 { margin: 0 0 10px; }
+        .card-info p { color: #777; font-size: 0.9rem; }
+
+        /* Features */
+        .features {
+            background: var(--dark);
+            color: white;
+            padding: 60px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .feature-box h3 { color: var(--secondary); }
+
+        /* Upload Section */
+        .upload-step {
+            padding: 80px 20px;
+            text-align: center;
+            background: var(--secondary);
+        }
+
+        /* Footer */
+        footer {
+            background: white;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">First<span>Sticker</span></div>
+        <div class="nav-links">
+            <a href="#">Types</a>
+            <a href="#">Gallery</a>
+            <a href="#">Pricing</a>
+            <a href="#" class="btn-cta">Design Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>Stick What You Love.</h1>
+        <p class="subtitle">The highest quality custom stickers on the planet. Vinyl, holographic, die-cut, and more. No minimums.</p>
+        <a href="#" class="btn-large">Start Creating</a>
+        <div style="margin-top: 40px; opacity: 0.6;">
+            ⭐⭐⭐⭐⭐ "Best print quality I've ever seen" - @ArtistUser
+        </div>
+    </header>
+
+    <!-- Product Types -->
+    <h2 class="section-title">Choose Your Material</h2>
+    <section class="products">
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="card-img img-vinyl">🚗</div>
+            <div class="card-info">
+                <h3>Outdoor Vinyl</h3>
+                <p>Waterproof, sun-proof, and tough. Perfect for cars and laptops.</p>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="card-img img-holo">✨</div>
+            <div class="card-info">
+                <h3>Holographic</h3>
+                <p>Rainbow glitter effect that changes color in the light.</p>
+            </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="card-img">✂️</div>
+            <div class="card-info">
+                <h3>Die-Cut</h3>
+                <p>Contoured cut around your artwork. The classic sticker look.</p>
+            </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="card">
+            <div class="card-img img-clear">💧</div>
+            <div class="card-info">
+                <h3>Clear Bumper</h3>
+                <p>Transparent background. Sleek look for dark surfaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Why Us -->
+    <section class="features">
+        <div class="feature-box">
+            <h3>⚡ Fast Shipping</h3>
+            <p>Production in 24 hours. Free shipping over $35.</p>
+        </div>
+        <div class="feature-box">
+            <h3>💎 High Quality</h3>
+            <p>3000 DPI prints with premium adhesives.</p>
+        </div>
+        <div class="feature-box">
+            <h3>🎨 Custom Shapes</h3>
+            <p>Cut to any shape you want. No dies required.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 First Sticker Co. | <a href="#">Privacy</a> | <a href="#">Contact</a></p>
+    </footer>
+
+</body>
+</html>
